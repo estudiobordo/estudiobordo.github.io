@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://estudiobordo.github.io/sitemap.xml
